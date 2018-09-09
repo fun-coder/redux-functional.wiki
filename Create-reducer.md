@@ -1,8 +1,11 @@
-```typescript
-import { combineReducers } from 'redux';
-import { ReducerMap } from '@qlee/redux-functional';
-import { taskActions } from './task-actions';
+Import `ReducerMap` class
 
+```typescript
+import { ReducerMap } from '@qlee/redux-functional';
+```
+
+Create reducers
+```typescript
 const dataReducer = new ReducerMap<Record<number, Task>>({})
   .watch(taskActions.add, (state, task: Task) => ({ ...state, [task.id]: task }))
   .watch(taskActions.patch, (state, id: number, task: Partial<Task>) => {
@@ -20,3 +23,11 @@ export const reducers = combineReducers({
   list: listReducer,
 });
 ```
+Typescript can help us check the types
+
+```typescript
+const dataReducer = new ReducerMap<Record<number, Task>>({})
+  .watch(taskActions.add, (state, task: number) => ...) // error if you use typescript
+```
+
+if you use javascript and want to handle the action without `ReducerMap`, you could handle the action with `payload` property which is the action arguments.
