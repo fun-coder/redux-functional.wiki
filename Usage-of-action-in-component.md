@@ -14,7 +14,7 @@ class HomeComponent extends React.Component<HomeComponentProps> {
 
 const mapDispatchToProps = <T extends Action>(dispatch: Dispatch<T>, ): HomePageProps => {
   return {
-    addTask: createTask(dispatch),
+    addTask: taskActions.add(dispatch),
   }
 };
                             
