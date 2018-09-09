@@ -9,3 +9,5 @@ Basic usage
 [Usage of action in component](https://github.com/fun-coder/redux-functional/wiki/Usage-of-action-in-component)
 
 Advanced usage
+
+[Create process](https://github.com/fun-coder/redux-functional/wiki/Create-process)
