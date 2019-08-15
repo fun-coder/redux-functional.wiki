@@ -13,8 +13,8 @@ interface TaskActions {
 const moduleName = 'tasks'
 export const taskActions = createAction<TaskActions>(moduleName, ['add', 'patch']);
 
-// taskActions.add = dispatch => (task: Task) => dispatch({type: '@tasks/add', payload: [task]});
-// taskActions.patch = dispatch => (id: number, task: Partial<Task>) => dispatch({type: '@tasks/patch', payload: [id, task]});
+// taskActions.add = (task: Task) => ({type: '@tasks/add', payload: [task]});
+// taskActions.patch = (id: number, task: Partial<Task>) => ({type: '@tasks/patch', payload: [id, task]});
 ```
 
 Typescript can help us check the types
