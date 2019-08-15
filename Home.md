@@ -1,6 +1,8 @@
 Welcome to the redux-functional wiki!
 
-Basic usage
+if you like **redux-saga**, you will also like redux-functional
+
+Basic usage 
 
 [Create Actions](https://github.com/fun-coder/redux-functional/wiki/Create-action)
 
