@@ -21,6 +21,6 @@ Typescript can help us check the types
 
 ```typescript
 const task: Task = ...
-taskActions.add(dispatch)(task) // it's ok
-taskActions.add(dispatch)(1) // error if you use typescript
+dispatch(taskActions.add(task)) // it's ok
+dispatch(taskActions.add(1)) // error if you use typescript
 ```
