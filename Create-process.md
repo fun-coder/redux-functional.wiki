@@ -30,7 +30,7 @@ import { ContainerAction } from '@qlee/redux-functional';
 import { createTask } from './task-processes';
 
 interface HomeComponentProps {
-  createTask?: ActionCreator<PAction>
+  createTask: (name: string) => any
 }
 
 class HomeComponent extends React.Component<HomeComponentProps> {
